@@ -3,9 +3,17 @@
 Arkadaşıma doğum günü hediyesi olarak yaptığım, telefonda tarayıcıdan oynanan küçük bir bakım/mola oyunu.
 Tasarım ve mimari: [docs/TASARIM.md](docs/TASARIM.md)
 
-| Oda | Yolculuk | Birlikte | Balık tutma |
+**Ekranlar**
+
+| Oda | Yolculuk | Birlikte | Akvaryum |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/screenshots/oda.png" width="200" alt="Oda: karakterin bakımı"> | <img src="docs/screenshots/yolculuk.png" width="200" alt="Yolculuk haritası, Van Gogh arka planı"> | <img src="docs/screenshots/birlikte.png" width="200" alt="Birlikte sekmesi"> | <img src="docs/screenshots/balik-tutma.png" width="200" alt="Balık tutma mini oyunu"> |
+| <img src="docs/screenshots/oda.png" width="200" alt="Oda: karakterin bakımı"> | <img src="docs/screenshots/yolculuk.png" width="200" alt="Yolculuk haritası, Van Gogh arka planı"> | <img src="docs/screenshots/birlikte.png" width="200" alt="Birlikte sekmesi"> | <img src="docs/screenshots/akvaryum.png" width="200" alt="Akvaryum ve balık koleksiyonu"> |
+
+**Yolculuktaki mini oyunlardan üçü**
+
+| Balık tutma | Hayvan kulesi | Büyük balık ol |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/balik-tutma.png" width="200" alt="Balık tutma mini oyunu"> | <img src="docs/screenshots/hayvan-kulesi.png" width="200" alt="Hayvan kulesi mini oyunu"> | <img src="docs/screenshots/buyuk-balik.png" width="200" alt="Büyük balık ol mini oyunu"> |
 
 > Ekran görüntülerindeki kişisel fotoğraf bulanıklaştırıldı.
 
