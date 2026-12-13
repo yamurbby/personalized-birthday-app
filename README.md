@@ -5,9 +5,9 @@ Tasarım ve mimari: [docs/TASARIM.md](docs/TASARIM.md)
 
 **Ekranlar**
 
-| Oda | Yolculuk | Birlikte | Akvaryum |
-|:---:|:---:|:---:|:---:|
-| <img src="docs/screenshots/oda.png" width="200" alt="Oda: karakterin bakımı"> | <img src="docs/screenshots/yolculuk.png" width="200" alt="Yolculuk haritası, Van Gogh arka planı"> | <img src="docs/screenshots/birlikte.png" width="200" alt="Birlikte sekmesi"> | <img src="docs/screenshots/akvaryum.png" width="200" alt="Akvaryum ve balık koleksiyonu"> |
+| Oda | Gardırop | Yolculuk | Birlikte | Akvaryum |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/oda.png" width="160" alt="Oda: karakterin bakımı"> | <img src="docs/screenshots/gardirop.png" width="160" alt="Gardırop: ikimize kombin"> | <img src="docs/screenshots/yolculuk.png" width="160" alt="Yolculuk haritası, Van Gogh arka planı"> | <img src="docs/screenshots/birlikte.png" width="160" alt="Birlikte sekmesi"> | <img src="docs/screenshots/akvaryum.png" width="160" alt="Akvaryum ve balık koleksiyonu"> |
 
 **Yolculuktaki mini oyunlardan üçü**
 
