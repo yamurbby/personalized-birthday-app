@@ -3,6 +3,12 @@
 Arkadaşıma doğum günü hediyesi olarak yaptığım, telefonda tarayıcıdan oynanan küçük bir bakım/mola oyunu.
 Tasarım ve mimari: [docs/TASARIM.md](docs/TASARIM.md)
 
+| Oda | Yolculuk | Birlikte | Balık tutma |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/oda.png" width="200" alt="Oda: karakterin bakımı"> | <img src="docs/screenshots/yolculuk.png" width="200" alt="Yolculuk haritası, Van Gogh arka planı"> | <img src="docs/screenshots/birlikte.png" width="200" alt="Birlikte sekmesi"> | <img src="docs/screenshots/balik-tutma.png" width="200" alt="Balık tutma mini oyunu"> |
+
+> Ekran görüntülerindeki kişisel fotoğraf bulanıklaştırıldı.
+
 ## Bu depoda olmayanlar
 
 Oyunun bütün kodu burada; ama bazı dosyalar kişisel olduğu ya da lisansı yeniden dağıtıma izin vermediği için depoya konmadı:
